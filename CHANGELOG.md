@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- Minimum versions: `mcp` 2.4.1, `pydantic-settings` 2.16.4; `ruff` 0.17.8 for development. All locked dependencies are updated.
+- The text content of tool results is compact JSON without indentation, as produced by `mcp` 2.4. The structured content is unchanged.
+
 ## 0.4.0
 
 ### Added
